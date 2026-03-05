@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# dataset
+fluorescent-neuron-dataset/
+
+# virtual environment
+unet_env/
+
+# logs
+*.log
